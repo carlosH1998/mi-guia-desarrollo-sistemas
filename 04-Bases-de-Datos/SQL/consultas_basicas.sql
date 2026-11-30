@@ -1,0 +1,4 @@
+-- Plantilla de estudio SQL: documentar aquí la estructura de una consulta SELECT.
+-- Temas: SELECT/FROM, WHERE, ORDER BY, GROUP BY, HAVING y funciones agregadas.
+-- Temas: JOIN, INSERT, UPDATE, DELETE, claves, transacciones e índices.
+-- Antes de ejecutar cambios, estudiar restricciones, respaldos y permisos.
